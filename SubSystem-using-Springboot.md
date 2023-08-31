@@ -1,4 +1,4 @@
-Certainly! Here's a simplified example of how you can structure the back-end using Spring Boot for the "EatTravelPray" website. Keep in mind that this example covers basic functionality, and in a real-world scenario, you would need to add more features, error handling, security measures, and database interactions.
+We will structure the back-end using Spring Boot for the "EatTravelPray" website. Keep in mind that this example covers basic functionality, and in a real-world scenario, you would need to add more features, error handling, security measures, and database interactions.
 
 1. **User Entity:**
 
